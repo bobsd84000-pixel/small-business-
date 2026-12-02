@@ -1,4 +1,4 @@
-# Small Business
+# Small Business BoB
 
 Site de présentation d'une petite entreprise : une seule page, simple à modifier, sans installation.
 
