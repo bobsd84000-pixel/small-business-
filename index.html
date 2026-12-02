@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Small Business</title>
+  <meta name="description" content="Site de présentation de votre petite entreprise.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f6f8;
+      --text: #1d2330;
+      --muted: #5a6475;
+      --accent: #1f6feb;
+      --accent-text: #ffffff;
+      --border: #dde2ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0f1419;
+        --surface: #182029;
+        --text: #e8ecf1;
+        --muted: #9aa5b5;
+        --accent: #4d9bff;
+        --accent-text: #0f1419;
+        --border: #2a3440;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f1419;
+      --surface: #182029;
+      --text: #e8ecf1;
+      --muted: #9aa5b5;
+      --accent: #4d9bff;
+      --accent-text: #0f1419;
+      --border: #2a3440;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 0;
+    }
+    .logo { font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--text); }
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 18px;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover { color: var(--text); }
+
+    .hero {
+      padding: 72px 0 56px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--accent-text);
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section { padding: 56px 0; }
+    section + section { border-top: 1px solid var(--border); }
+    h2 { font-size: 1.6rem; margin: 0 0 24px; }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .about p { color: var(--muted); max-width: 720px; }
+
+    .contact-list { list-style: none; padding: 0; margin: 0; }
+    .contact-list li { padding: 8px 0; border-bottom: 1px solid var(--border); }
+    .contact-list li:last-child { border-bottom: none; }
+    .contact-list a { color: var(--accent); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#accueil" class="logo">Small Business</a>
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero container" id="accueil">
+      <h1>Votre petite entreprise, au service de votre quartier</h1>
+      <p>Des services simples, fiables et à prix juste. Remplacez ce texte par la présentation de votre activité.</p>
+      <a href="#contact" class="btn">Nous contacter</a>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <h2>Nos services</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Service 1</h3>
+            <p>Décrivez brièvement ce que vous proposez à vos clients.</p>
+          </div>
+          <div class="card">
+            <h3>Service 2</h3>
+            <p>Décrivez brièvement ce que vous proposez à vos clients.</p>
+          </div>
+          <div class="card">
+            <h3>Service 3</h3>
+            <p>Décrivez brièvement ce que vous proposez à vos clients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="about">
+      <div class="container">
+        <h2>À propos de nous</h2>
+        <p>Présentez ici votre histoire, vos valeurs et ce qui vous distingue. Dites qui vous êtes et pourquoi les clients vous font confiance.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li>Adresse : <span>123 rue Exemple, 75000 Ville</span></li>
+          <li>Téléphone : <a href="tel:+33000000000">+33 0 00 00 00 00</a></li>
+          <li>Courriel : <a href="mailto:contact@exemple.fr">contact@exemple.fr</a></li>
+          <li>Horaires : <span>Lundi au vendredi, 9h à 18h</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© Small Business. Tous droits réservés.</div>
+  </footer>
+</body>
+</html>
