@@ -120,6 +120,21 @@
     .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
     .card p { margin: 0; color: var(--muted); }
 
+    .skills {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+    }
+    .skills li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+    }
+
     .about p { color: var(--muted); max-width: 720px; }
 
     .contact-list { list-style: none; padding: 0; margin: 0; }
@@ -143,6 +158,7 @@
       <nav>
         <ul>
           <li><a href="#services">Services</a></li>
+          <li><a href="#competences">Compétences</a></li>
           <li><a href="#apropos">À propos</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -174,6 +190,19 @@
             <p>Décrivez brièvement ce que vous proposez à vos clients.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="competences">
+      <div class="container">
+        <h2>Compétences</h2>
+        <ul class="skills">
+          <li>Automatisation de processus</li>
+          <li>Création de workflows</li>
+          <li>Intégration d'outils</li>
+          <li>Réseaux et infrastructure</li>
+          <li>Accompagnement des équipes</li>
+        </ul>
       </div>
     </section>
 
